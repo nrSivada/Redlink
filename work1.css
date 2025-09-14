@@ -226,3 +226,15 @@ i {
         margin: 0 5px;
     }
 }
+@media (min-width:320px)and (max-width:479px){
+    .first{
+        margin-top: 260px;
+        height: 200px;
+    }
+    .first h1{
+        text-align: center;
+    }
+    .first button{
+        width:120px;
+    }
+}
