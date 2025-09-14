@@ -1,0 +1,228 @@
+.navbar {
+    background-color:  #f44336;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    position: fixed;
+    width: 100%;
+    cursor: pointer;
+    top: 0;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+
+}
+
+.navbar li {
+    padding: 16px 24px;
+    font-size: x-large;
+}
+
+.navbar li a {
+    text-decoration: none;
+    color: white;
+    background-color: none;
+}
+
+.navbar .home a {
+    color: black;
+}
+
+.home {
+    background-color: white;
+}
+.navbar .home:hover{
+    background-color: gray;
+}
+.navbar li:hover a{
+    color: black;
+}
+
+
+.first {
+    background-color:  #f44336;
+    height: 400px;
+    width: 100%;
+    align-items: center;
+    text-align: center;
+    padding-top: 130px;
+    color: white;
+    font-size: xx-large;
+    margin-top: 60px;
+    
+}
+
+button {
+    background-color: black;
+    color: white;
+    width: 150px;
+    height: 50px;
+    font-size: large;
+}
+
+button:hover {
+    background-color: grey;
+    cursor: pointer;
+}
+
+.second {
+
+    font-size: larger;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 95px;
+    padding-left: 160px;
+    padding-right: 160px;
+    padding-top: 5px;
+
+}
+
+* {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 200;
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    color: black;
+    font-size: medium;
+}
+
+#secpara {
+    color: gray;
+}
+
+.third {
+    background-color: rgb(243, 243, 221);
+    font-size: larger;
+    padding-left: 160px;
+    padding-right: 160px;
+    padding-top: 5px;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.four {
+    background-color: grey;
+    text-align: center;
+    color: white;
+    height: 200px;
+}
+
+#quote {
+    padding-top: 80px;
+}
+
+a {
+    color: grey;
+}
+
+.last {
+    text-align: center;
+    margin-top: 160px;
+    margin-bottom: 80px;
+}
+
+i {
+    font-size: x-large;
+    color: grey;
+}
+
+.navbar ul :hover {
+    background-color: white;
+    color: black;
+}
+/* -------------------- Responsive CSS -------------------- */
+@media (max-width: 1024px) {
+    .second, .third {
+        padding-left: 60px;
+        padding-right: 60px;
+        gap: 40px;
+        height: auto;
+    }
+    .second img, .third img {
+        max-width: 180px;
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    
+    .navbar ul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .navbar li {
+        font-size: large;
+        width: 100%;
+    }
+
+    
+    .second, .third {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        height: auto;
+    }
+    .second .image, .third .img1 {
+        text-align: center;
+    }
+    .second img, .third img {
+        width: 80%;
+        height: auto;
+    }
+    .dis, .dis1 {
+        text-align: left;
+    }
+    .first{
+        margin-top: 260px;
+    }
+}
+
+@media (max-width: 480px) {
+    .first {
+        font-size: large;
+        padding-top: 80px;
+        height: auto;
+        margin-top: 100px;
+    }
+    .first h1 {
+        font-size: 1.8rem;
+    }
+    .first h5 {
+        font-size: 1rem;
+    }
+    button {
+        width: 100%;
+        height: 45px;
+        font-size: medium;
+    }
+
+    .second, .third {
+        padding: 15px;
+        gap: 20px;
+    }
+    .four {
+        height: auto;
+        padding: 40px 10px;
+    }
+    #quote {
+        padding-top: 0;
+        font-size: 1rem;
+    }
+    .last {
+        margin: 40px 0;
+        font-size: small;
+    }
+    i {
+        font-size: large;
+        margin: 0 5px;
+    }
+}
